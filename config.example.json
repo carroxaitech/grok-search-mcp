@@ -1,0 +1,31 @@
+{
+  "grok": {
+    "api_url": "https://api.x.ai/v1",
+    "api_key": "your-grok-api-key",
+    "model": "grok-4.7-build-fast",
+    "api_mode": "auto",
+    "enable_web_search": true,
+    "enable_x_search": true,
+    "timeout_seconds": 120,
+    "proxy": ""
+  },
+  "tavily": {
+    "enabled": true,
+    "api_url": "https://api.tavily.com",
+    "api_key": "tvly-your-tavily-key"
+  },
+  "firecrawl": {
+    "enabled": true,
+    "api_url": "https://api.firecrawl.dev/v2",
+    "api_key": "fc-your-firecrawl-key"
+  },
+  "retry": {
+    "max_attempts": 3,
+    "multiplier": 1.0,
+    "max_wait": 10
+  },
+  "logging": {
+    "level": "INFO",
+    "debug": false
+  }
+}
