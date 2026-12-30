@@ -1,6 +1,6 @@
 # grok-search-mcp
 
-English | 简体中文
+[English](README.md) | 简体中文
 
 面向 Claude Code / Codex / Antigravity CLI 等 Agent 的本地 stdio MCP 搜索服务，融合 **Grok 原生多跳联网与 X 搜索**（`/v1/responses` + `web_search` / `x_search`）、**六阶段结构化搜索规划**以及 **Tavily / Firecrawl 高保真网页抓取与站点建图**。
 
